@@ -35,20 +35,26 @@ A web application for managing employee records.
 - Create, read, update and delete employee records
 - Search employee information
 - Dashboard with employee statistics
-- **Tech Stack:** React.js, Axios, JSON Server, Bootstrap/CSS
+
+**Tech Stack:** React.js, Axios, JSON Server
+
+[View Project](https://github.com/amarnathupadhyay175-oss/Employee-Management-System)
 
 ### 2. Library Management System
-A web application for managing library book records.
+A web application to manage library book records.
 - Add and view books
 - Update and delete book details
-- Manage book records through API integration
-- **Tech Stack:** React.js, Axios, JSON Server
+
+**Tech Stack:** React.js, Axios, JSON Server
+
+[View Project](https://github.com/amarnathupadhyay175-oss/Library-Management-React.js)
 
 ### 3. Restaurant Management System
-A collaborative team project focused on restaurant operations.
-- Developing a restaurant management application
-- Working collaboratively with a team
-- **Tech Stack:** React.js, Node.js, Express.js
+A collaborative restaurant management project.
+
+**Tech Stack:** React.js, Node.js, Express.js
+
+[View Project](https://github.com/amarnathupadhyay175-oss/React-All-Projects)
 
 ## Currently Improving
 
